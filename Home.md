@@ -1,4 +1,4 @@
-Welcome to the magtag_aqi wiki!
+## Welcome to the magtag_aqi wiki!
 
 Project utilizes Adafruit Mag tag:  https://learn.adafruit.com/adafruit-magtag
 
@@ -9,3 +9,6 @@ The data comes from the EPA airnow.gov.  The API is published at https://docs.ai
 You can sign up for a free account, get the API key and also test the json output for your area.  
 
 In the near future, I want to add display of the forecast for coming days.  
+
+### Secrets.py
+This project uses secrets.py.  Be sure to set your own ssid, wifi password, zipcode, and put your airnow API key in.  
